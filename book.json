@@ -81,6 +81,14 @@
       "py": "./c10.py",
       "tests": [],
       "additionalFiles": []
+    },
+    {
+      "id": "c11",
+      "name": "Space Mission",
+      "guide": "./c11.md",
+      "py": "./c11.py",
+      "tests": [],
+      "additionalFiles": []
     }
 
   ]
